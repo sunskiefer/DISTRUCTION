@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DISTRUCTION Panel Editor</title>
+<style>
+/* A toolbar, the 1280 x 628 Force page scaled to the window, an inspector under it. The plugin's own black panel,
+   its one red accent. */
+@font-face { font-family: "TW"; src: url(__FONT__) format("truetype"); font-weight: 600; }
+:root { --bg: #141414; --panel: #1f1f1f; --line: #353535; --fg: #eeeeee; --dim: #9c9c9c; --accent: #f53739; --bad: #ff3b3b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.4 system-ui, sans-serif; padding: 12px max(14px, env(safe-area-inset-left)) 40px; }
+h1 { font: 700 22px/1.2 "TW", system-ui; margin: 0 12px 0 0; letter-spacing: .03em; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+button, input, textarea, label.chk { font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 6px 12px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+input[type=number] { width: 84px; padding: 4px 6px; }
+.sp { flex: 1; }
+.hint { color: var(--dim); font-size: 14px; margin: 0; }
+#wrap { position: relative; width: 100%; overflow: hidden; border: 1px solid var(--line); background: #000; }
+#stage { position: absolute; left: 0; top: 0; width: 1280px; height: 628px; transform-origin: 0 0; background-size: 1280px 628px; }
+#over { position: absolute; inset: 0; background-size: 1280px 628px; opacity: .35; pointer-events: none; display: none; z-index: 20; }
+.it { position: absolute; cursor: grab; touch-action: none; user-select: none; }
+.it img { position: absolute; pointer-events: none; }
+.lb { position: absolute; font: 600 36px/1 "TW", sans-serif; color: #eee; white-space: nowrap; transform: translate(-50%, -50%); cursor: grab; touch-action: none; user-select: none; padding: 2px 3px; }
+.sel { outline: 3px dashed #ffffff; outline-offset: 2px; z-index: 10; }
+.bad { box-shadow: 0 0 0 3px var(--bad); }
+.lb.bad { color: #ff8a8a; }
+#insp { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; min-height: 44px; margin-top: 8px; padding: 8px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; }
+#insp label { display: flex; gap: 6px; align-items: center; color: var(--dim); }
+#insp b { color: var(--fg); }
+#out { width: 100%; height: 120px; margin-top: 8px; font: 12px/1.35 ui-monospace, monospace; }
+#warn { color: var(--bad); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="bar"><h1>DISTRUCTION Panel Editor</h1>
+<p class="hint">Drag any control (its name comes along) or a name on its own. Shift-click to pick several. Arrow keys move 1 px (Shift: 10). EXPORT, put <b>userlayout.json</b> in the plugin's <b>art</b> folder, build.</p></div>
+<div class="bar" id="tabs"></div>
+<div class="bar">
+  <button data-al="left">Align left</button><button data-al="cx">Centres across</button><button data-al="right">Align right</button>
+  <button data-al="top">Align top</button><button data-al="cy">Centres down</button><button data-al="bottom">Align bottom</button>
+  <button data-al="spreadx">Spread across</button><button data-al="spready">Spread down</button>
+  <label class="chk"><input type="checkbox" id="showOver"> approved panel over it</label>
+  <span class="sp"></span>
+  <button id="reset">Reset page</button><button id="imp">Import…</button><input type="file" id="file" accept=".json" hidden>
+  <button id="exp" class="on">EXPORT userlayout.json</button>
+</div>
+<div id="wrap"><div id="stage"><div id="over"></div></div></div>
+<div id="insp"><span class="hint">Nothing picked.</span></div>
+<p id="warn"></p>
+<textarea id="out" readonly placeholder="The exported layout shows here too."></textarea>
+<script>
+const D = __DATA__;
+const W = D.W, H = D.H;
+const stage = document.getElementById("stage"), wrap = document.getElementById("wrap"), over = document.getElementById("over");
+let page = D.pages[0], sel = [], els = [];
+const orig = JSON.parse(JSON.stringify(D.items));
+const items = D.items;
+const meas = document.createElement("canvas").getContext("2d");
+
+function fit() { const s = wrap.clientWidth / W; stage.style.transform = `scale(${s})`; wrap.style.height = (H * s) + "px"; return s; }
+let scale = 1;
+window.addEventListener("resize", () => { scale = fit(); });
+
+function rectOf(it) {
+  if (it.kind === "knob" || it.kind === "att" || it.kind === "encoder") { const r = it.r + 4; return [it.cx - r, it.cy - r, it.cx + r, it.cy + r]; }
+  if (it.kind === "step") return [it.cx - it.w / 2, it.top + 40, it.cx + it.w / 2, it.top + 40 + it.h];
+  if (it.kind === "tiles") { let a = [1e9, 1e9, -1e9, -1e9]; for (const b of it.boxes) { a = [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[0] + b[2]), Math.max(a[3], b[1] + b[3])]; } return a; }
+  const b = it.box; return [b[0], b[1], b[0] + b[2], b[1] + b[3]];
+}
+function labelRect(it) {
+  if (!it.lxy || !it.label) return null;
+  meas.font = '600 36px "TW"';
+  const w = meas.measureText(it.label).width;
+  return [it.lxy[0] - w / 2, it.lxy[1] - 12, it.lxy[0] + w / 2, it.lxy[1] + 14];
+}
+function moveItem(it, dx, dy) {
+  if ("cx" in it) { it.cx += dx; }
+  if ("cy" in it) it.cy += dy;
+  if ("top" in it) it.top += dy;
+  if (it.box) { it.box[0] += dx; it.box[1] += dy; }
+  if (it.boxes) for (const b of it.boxes) { b[0] += dx; b[1] += dy; }
+}
+
+function draw() {
+  stage.style.backgroundImage = `url(${D.bg[page].bare})`;
+  over.style.backgroundImage = `url(${D.bg[page].built})`;
+  for (const e of els) e.remove();
+  els = [];
+  items.forEach((it, i) => {
+    if (it.page !== page) return;
+    const [x0, y0, x1, y1] = rectOf(it);
+    const d = document.createElement("div");
+    d.className = "it"; d.dataset.i = i; d.dataset.part = "c";
+    d.style.left = x0 + "px"; d.style.top = y0 + "px"; d.style.width = (x1 - x0) + "px"; d.style.height = (y1 - y0) + "px";
+    if (it.knk || it.kind === "encoder") {
+      const im = new Image(); im.src = it.knk ? D.knobs[it.knk][String(it.r)] : Object.values(it.pics)[0];
+      const s = it.kind === "encoder" ? null : 2 * it.r + 8;
+      im.onload = () => { const w = s || im.naturalWidth; im.style.width = w + "px"; im.style.height = w + "px";
+        im.style.left = ((x1 - x0) - w) / 2 + "px"; im.style.top = ((y1 - y0) - w) / 2 + "px"; };
+      d.appendChild(im);
+    } else if (it.kind === "tiles") {
+      it.boxes.forEach((b, j) => { const im = new Image(); im.src = it.pics[j];
+        im.style.left = (b[0] - x0) + "px"; im.style.top = (b[1] - y0) + "px"; im.style.width = b[2] + "px"; im.style.height = b[3] + "px"; d.appendChild(im); });
+    } else {
+      const im = new Image(); im.src = it.pic; im.style.left = 0; im.style.top = 0; im.style.width = "100%"; im.style.height = "100%"; d.appendChild(im);
+    }
+    stage.appendChild(d); els.push(d);
+    if (it.lxy && it.label) {
+      const l = document.createElement("div");
+      l.className = "lb"; l.dataset.i = i; l.dataset.part = "l"; l.textContent = it.label;
+      l.style.left = it.lxy[0] + "px"; l.style.top = it.lxy[1] + "px";
+      stage.appendChild(l); els.push(l);
+    }
+  });
+  mark(); inspector();
+}
+
+function hit(a, b, m) { return a[0] < b[2] + m && b[0] < a[2] + m && a[1] < b[3] + m && b[1] < a[3] + m; }
+function mark() {
+  const parts = [];
+  items.forEach((it, i) => { if (it.page !== page) return; parts.push({ i, p: "c", r: rectOf(it) }); const l = labelRect(it); if (l) parts.push({ i, p: "l", r: l }); });
+  const bad = new Set();
+  for (let a = 0; a < parts.length; a++) {
+    const A = parts[a];
+    if (A.r[3] > D.strip - 3 || A.r[0] < 62 || A.r[2] > W - 62 || A.r[1] < 0) bad.add(A.i + A.p);
+    for (const [sx, sy] of D.screws) { const nx = Math.min(Math.max(sx, A.r[0]), A.r[2]), ny = Math.min(Math.max(sy, A.r[1]), A.r[3]); if (Math.hypot(sx - nx, sy - ny) < 20) bad.add(A.i + A.p); }
+    const sc = D.screens[page]; if (sc && hit(A.r, sc, 2)) bad.add(A.i + A.p);
+    for (let b = a + 1; b < parts.length; b++) { const B = parts[b];
+      if (hit(A.r, B.r, 3)) { bad.add(A.i + A.p); bad.add(B.i + B.p); } }
+  }
+  let n = 0;
+  for (const e of els) { const k = e.dataset.i + e.dataset.part; const b = bad.has(k); e.classList.toggle("bad", b); if (b) n++;
+    e.classList.toggle("sel", sel.some(s => s.i == e.dataset.i && s.p === e.dataset.part)); }
+  document.getElementById("warn").textContent = n ? `${n} part(s) in red: they touch another part, a screw, a screen, the panel edge or the jack strip.` : "";
+}
+
+function inspector() {
+  const box = document.getElementById("insp");
+  box.innerHTML = "";
+  if (sel.length !== 1) { box.innerHTML = sel.length ? `<span class="hint">${sel.length} parts picked: align or spread them, or drag.</span>` : '<span class="hint">Nothing picked.</span>'; return; }
+  const { i, p } = sel[0], it = items[i];
+  const add = (lbl, get, set, step = 1) => { const L = document.createElement("label"); L.textContent = lbl; const inp = document.createElement("input");
+    inp.type = "number"; inp.step = step; inp.value = Math.round(get()); inp.oninput = () => { const v = parseFloat(inp.value); if (!isNaN(v)) { set(v); draw(); } }; L.appendChild(inp); box.appendChild(L); };
+  const t = document.createElement("b"); t.textContent = (it.label || it.key) + (p === "l" ? "  (name)" : ""); box.appendChild(t);
+  if (p === "l") { add("x", () => it.lxy[0], v => it.lxy[0] = v); add("y", () => it.lxy[1], v => it.lxy[1] = v); return; }
+  if ("cx" in it) add("centre x", () => it.cx, v => it.cx = v);
+  if ("cy" in it) add("centre y", () => it.cy, v => it.cy = v);
+  if ("top" in it) add("top", () => it.top, v => it.top = v);
+  if (it.kind === "knob" || it.kind === "att") {
+    const ks = Object.keys(D.knobs[it.knk]).map(Number).sort((a, b) => a - b);
+    add("radius", () => it.r, v => { it.r = ks.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a); }, 2);
+  }
+  if (it.kind === "step") add("width", () => it.w, v => it.w = Math.max(120, v), 2);
+  if (it.box) { add("x", () => it.box[0], v => it.box[0] = v); add("y", () => it.box[1], v => it.box[1] = v);
+    add("width", () => it.box[2], v => it.box[2] = Math.max(60, v), 2); add("height", () => it.box[3], v => it.box[3] = Math.max(40, v), 2); }
+  if (it.kind === "tiles") { const b0 = it.boxes[0]; add("x", () => b0[0], v => moveItem(it, v - b0[0], 0)); add("y", () => b0[1], v => moveItem(it, 0, v - b0[1])); }
+  if (it.lxy && it.kind !== "tiles" && it.kind !== "tile" && it.kind !== "button") {
+    const b = document.createElement("button"); b.textContent = "Name back under it";
+    b.onclick = () => { if (it.kind === "step") it.lxy = [it.cx, it.top + 14]; else it.lxy = [it.cx, it.cy + it.r + 20]; draw(); }; box.appendChild(b);
+  }
+}
+
+let drag = null;
+stage.addEventListener("pointerdown", e => {
+  const t = e.target.closest(".it, .lb"); if (!t) { sel = []; mark(); inspector(); return; }
+  const k = { i: +t.dataset.i, p: t.dataset.part };
+  const has = sel.some(s => s.i === k.i && s.p === k.p);
+  if (e.shiftKey) { sel = has ? sel.filter(s => !(s.i === k.i && s.p === k.p)) : sel.concat([k]); }
+  else if (!has) sel = [k];
+  drag = { x: e.clientX, y: e.clientY, moved: false };
+  t.setPointerCapture(e.pointerId);
+  mark(); inspector();
+});
+stage.addEventListener("pointermove", e => {
+  if (!drag) return;
+  const dx = Math.round((e.clientX - drag.x) / scale), dy = Math.round((e.clientY - drag.y) / scale);
+  if (!dx && !dy) return;
+  drag.x += dx * scale; drag.y += dy * scale; drag.moved = true;
+  shift(dx, dy);
+});
+stage.addEventListener("pointerup", () => { if (drag && drag.moved) draw(); drag = null; });
+function shift(dx, dy) {
+  // a control takes its name along, unless the name is picked too (a name picked alone moves alone)
+  const go = sel.slice();
+  for (const s of sel) if (s.p === "c" && items[s.i].lxy && !sel.some(q => q.i === s.i && q.p === "l")) go.push({ i: s.i, p: "l" });
+  for (const s of go) { const it = items[s.i]; if (s.p === "l") { it.lxy[0] += dx; it.lxy[1] += dy; } else moveItem(it, dx, dy); }
+  for (const e of els) { if (go.some(q => q.i == e.dataset.i && q.p === e.dataset.part)) { e.style.left = (parseFloat(e.style.left) + dx) + "px"; e.style.top = (parseFloat(e.style.top) + dy) + "px"; } }
+  mark();
+}
+document.addEventListener("keydown", e => {
+  if (!sel.length || e.target.tagName === "INPUT") return;
+  const m = e.shiftKey ? 10 : 1, k = { ArrowLeft: [-m, 0], ArrowRight: [m, 0], ArrowUp: [0, -m], ArrowDown: [0, m] }[e.key];
+  if (k) { e.preventDefault(); shift(k[0], k[1]); inspector(); }
+});
+
+function partRect(s) { return s.p === "l" ? labelRect(items[s.i]) : rectOf(items[s.i]); }
+document.querySelectorAll("[data-al]").forEach(b => b.onclick = () => {
+  if (sel.length < 2) return;
+  const how = b.dataset.al, rs = sel.map(partRect);
+  const L = Math.min(...rs.map(r => r[0])), R = Math.max(...rs.map(r => r[2])), T = Math.min(...rs.map(r => r[1])), B = Math.max(...rs.map(r => r[3]));
+  const ref = rs[0];
+  const move = (s, dx, dy) => { const it = items[s.i]; if (s.p === "l") { it.lxy[0] += dx; it.lxy[1] += dy; } else moveItem(it, dx, dy); };
+  if (how === "spreadx" || how === "spready") {
+    const ax = how === "spreadx" ? 0 : 1, order = sel.map((s, j) => [s, rs[j]]).sort((a, b) => (a[1][ax] + a[1][ax + 2]) - (b[1][ax] + b[1][ax + 2]));
+    const c0 = (order[0][1][ax] + order[0][1][ax + 2]) / 2, c1 = (order[order.length - 1][1][ax] + order[order.length - 1][1][ax + 2]) / 2;
+    order.forEach(([s, r], j) => { const want = c0 + (c1 - c0) * j / (order.length - 1), now = (r[ax] + r[ax + 2]) / 2; move(s, ax ? 0 : Math.round(want - now), ax ? Math.round(want - now) : 0); });
+  } else sel.forEach((s, j) => { const r = rs[j];
+    const dx = how === "left" ? L - r[0] : how === "right" ? R - r[2] : how === "cx" ? (ref[0] + ref[2]) / 2 - (r[0] + r[2]) / 2 : 0;
+    const dy = how === "top" ? T - r[1] : how === "bottom" ? B - r[3] : how === "cy" ? (ref[1] + ref[3]) / 2 - (r[1] + r[3]) / 2 : 0;
+    move(s, Math.round(dx), Math.round(dy)); });
+  draw();
+});
+
+function exportLayout() {
+  const out = { plugin: "DISTRUCTION", version: 1, items: [] };
+  items.forEach((it, i) => {
+    const o = orig[i], m = { page: it.page, key: it.key };
+    if ("cx" in it) m.cx = it.cx; if ("cy" in it) m.cy = it.cy; if ("r" in it) m.r = it.r;
+    if ("top" in it) { m.top = it.top; m.w = it.w; }
+    if (it.box) m.box = it.box; if (it.boxes) m.boxes = it.boxes;
+    if (it.lxy) m.label_xy = it.lxy;
+    out.items.push(m);
+  });
+  return JSON.stringify(out, null, 1);
+}
+document.getElementById("exp").onclick = () => {
+  const s = exportLayout();
+  document.getElementById("out").value = s;
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([s], { type: "application/json" })); a.download = "userlayout.json"; a.click();
+};
+document.getElementById("imp").onclick = () => document.getElementById("file").click();
+document.getElementById("file").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const j = JSON.parse(await f.text());
+  for (const m of j.items || []) { const it = items.find(x => x.page === m.page && x.key === m.key); if (!it) continue;
+    for (const k of ["cx", "cy", "r", "top", "w"]) if (k in m && k in it) it[k] = m[k];
+    if (m.box) it.box = m.box; if (m.boxes) it.boxes = m.boxes; if (m.label_xy) it.lxy = m.label_xy; }
+  draw();
+};
+document.getElementById("reset").onclick = () => { items.forEach((it, i) => { if (it.page === page) items[i] = JSON.parse(JSON.stringify(orig[i])); }); sel = []; draw(); };
+document.getElementById("showOver").onchange = e => { over.style.display = e.target.checked ? "block" : "none"; };
+
+const tabs = document.getElementById("tabs");
+D.pages.forEach(p => { const b = document.createElement("button"); b.textContent = p; b.onclick = () => { page = p; sel = [];
+  tabs.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); draw(); }; if (p === page) b.classList.add("on"); tabs.appendChild(b); });
+document.fonts.load('600 36px "TW"').then(() => { scale = fit(); draw(); });
+scale = fit(); draw();
+</script>
+</body>
+</html>

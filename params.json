@@ -1,0 +1,4162 @@
+{
+ "params": [
+  {
+   "key": "gain",
+   "name": "Gain",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.45,
+   "dynamic_display": true
+  },
+  {
+   "key": "mod",
+   "name": "Mod",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "bias",
+   "name": "Bias",
+   "min": -1.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "xover",
+   "name": "Crossover",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "lpf_in",
+   "name": "LPF In",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 1.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "lpf_out",
+   "name": "LPF Out",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 1.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_gain",
+   "name": "Gain CV Amount",
+   "min": -1.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_mod",
+   "name": "Mod CV Amount",
+   "min": -1.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_bias",
+   "name": "Bias CV Amount",
+   "min": -1.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "att_xover",
+   "name": "Crossover CV Amount",
+   "min": -1.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "type",
+   "name": "Type",
+   "options": [
+    "01 Disto",
+    "02 SftClp",
+    "03 HardClp",
+    "04 StrgrC",
+    "05 Crest",
+    "06 Fezz",
+    "07 Fuss",
+    "08 Attrac",
+    "09 SmartE",
+    "10 Sstrgi",
+    "11 WavFld",
+    "12 NoizE",
+    "13 Antipol",
+    "14 Anti+",
+    "15 Cross",
+    "16 Cubic",
+    "17 Vshpe",
+    "18 Square",
+    "19 Lowfi",
+    "20 Lowrfi",
+    "21 BrwnNz",
+    "22 Filter",
+    "23 DwnSpl",
+    "24 Bitcrsh",
+    "25 Jelly",
+    "26 Fractl",
+    "27 Accum",
+    "28 TimeFr",
+    "29 Clicks",
+    "30 ChastB",
+    "31 SuspB",
+    "32 VariWS",
+    "33 Vinyl",
+    "34 Vynil",
+    "35 Bounce",
+    "36 Zippy",
+    "37 Valve"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "fam",
+   "name": "Family",
+   "options": [
+    "S",
+    "X",
+    "O"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "run_mode",
+   "name": "Running Mode",
+   "options": [
+    "PRODUCER",
+    "SWITCH",
+    "CV",
+    "TRIGGER"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "step_1",
+   "name": "Step 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_2",
+   "name": "Step 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_3",
+   "name": "Step 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_4",
+   "name": "Step 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_5",
+   "name": "Step 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_6",
+   "name": "Step 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_7",
+   "name": "Step 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "step_8",
+   "name": "Step 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "seq_num",
+   "name": "Sequence",
+   "min": 1.0,
+   "max": 16.0,
+   "default": 1.0,
+   "display": "int",
+   "refresh_display": true
+  },
+  {
+   "key": "seq_len",
+   "name": "Sequence Length",
+   "min": 1.0,
+   "max": 8.0,
+   "default": 8.0,
+   "display": "int",
+   "refresh_display": true
+  },
+  {
+   "key": "seq_start",
+   "name": "Start Step",
+   "min": 1.0,
+   "max": 8.0,
+   "default": 1.0,
+   "display": "int",
+   "refresh_display": true
+  },
+  {
+   "key": "seq_reset",
+   "name": "Steps Reset",
+   "options": [
+    "INST",
+    "NEXT"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "trig_rate",
+   "name": "Trigger Rate",
+   "options": [
+    "1/1",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/4T",
+    "1/8T",
+    "1/16T"
+   ],
+   "default": 4,
+   "refresh_display": true
+  },
+  {
+   "key": "save_step",
+   "name": "Save Step",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "pot_gain",
+   "name": "Gain Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "pot_mod",
+   "name": "Mod Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "pot_bias",
+   "name": "Bias Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "pot_xover",
+   "name": "Xover Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "pot_lpf_in",
+   "name": "Lpf In Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "pot_lpf_out",
+   "name": "Lpf Out Knob Mode",
+   "options": [
+    "LATCH",
+    "RELAT",
+    "OVRD"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo_wave",
+   "name": "LFO Wave",
+   "options": [
+    "SINE",
+    "TRI",
+    "RAMP UP",
+    "RAMP DN",
+    "SQUARE",
+    "STEPPED"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo_sync",
+   "name": "LFO Sync",
+   "options": [
+    "FREE",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/4T",
+    "1/8T",
+    "1/16T"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo_slow",
+   "name": "LFO Slow",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "lfo_freq",
+   "name": "LFO Freq",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo_sample",
+   "name": "LFO S&H",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo_pw",
+   "name": "LFO PW",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo_smooth",
+   "name": "LFO Smooth",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo_offset",
+   "name": "LFO Offset",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "lfo_scale",
+   "name": "LFO Scale",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 1.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "td_range",
+   "name": "Tidal Range",
+   "options": [
+    "LOW",
+    "MED",
+    "HIGH"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "td_ramp",
+   "name": "Tidal Ramp",
+   "options": [
+    "AD",
+    "CYCLE",
+    "AR"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "td_output",
+   "name": "Tidal Output",
+   "options": [
+    "GATES",
+    "AMP",
+    "SLOPE",
+    "FREQ"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "td_sync",
+   "name": "Tidal Sync",
+   "options": [
+    "FREE",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/4T",
+    "1/8T",
+    "1/16T"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "td_freq",
+   "name": "Tidal Freq",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "td_shape",
+   "name": "Tidal Shape",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "td_slope",
+   "name": "Tidal Slope",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "td_smooth",
+   "name": "Tidal Smooth",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "td_shift",
+   "name": "Tidal Shift",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_t_rate",
+   "name": "Random T Rate",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_t_bias",
+   "name": "Random T Bias",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_t_jitter",
+   "name": "Random Jitter",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_deja_vu",
+   "name": "Random Deja Vu",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_length",
+   "name": "Random Length",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_x_spread",
+   "name": "Random Spread",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_x_bias",
+   "name": "Random X Bias",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_x_steps",
+   "name": "Random Steps",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_display": true
+  },
+  {
+   "key": "mb_t_mode",
+   "name": "Random T Mode",
+   "options": [
+    "COIN",
+    "CLUSTR",
+    "DRUMS"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_t_range",
+   "name": "Random T Range",
+   "options": [
+    "x1/4",
+    "x1",
+    "x4"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_y_div",
+   "name": "Random Y Divider",
+   "options": [
+    "1/64",
+    "1/48",
+    "1/32",
+    "1/24",
+    "1/16",
+    "1/12",
+    "1/8",
+    "1/6",
+    "1/4",
+    "1/3",
+    "1/2",
+    "1/1"
+   ],
+   "default": 4,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_x_mode",
+   "name": "Random X Mode",
+   "options": [
+    "IDENT",
+    "BUMP",
+    "TILT"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_x_range",
+   "name": "Random X Range",
+   "options": [
+    "+2 V",
+    "+5 V",
+    "+/-5 V"
+   ],
+   "default": 2,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_x_scale",
+   "name": "Random X Scale",
+   "options": [
+    "MAJOR",
+    "MINOR",
+    "PENTA",
+    "PELOG",
+    "BHAIRAV",
+    "SHRI"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_sync",
+   "name": "Random Sync",
+   "options": [
+    "FREE",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/4T",
+    "1/8T",
+    "1/16T"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_t_dv",
+   "name": "Random T Deja Vu",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "mb_x_dv",
+   "name": "Random X Deja Vu",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "seq_num_prev",
+   "name": "Sequence -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_num",
+   "step_delta": -1
+  },
+  {
+   "key": "seq_num_next",
+   "name": "Sequence +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_num",
+   "step_delta": 1
+  },
+  {
+   "key": "seq_len_prev",
+   "name": "Sequence Length -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_len",
+   "step_delta": -1
+  },
+  {
+   "key": "seq_len_next",
+   "name": "Sequence Length +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_len",
+   "step_delta": 1
+  },
+  {
+   "key": "seq_start_prev",
+   "name": "Start Step -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_start",
+   "step_delta": -1
+  },
+  {
+   "key": "seq_start_next",
+   "name": "Start Step +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_start",
+   "step_delta": 1
+  },
+  {
+   "key": "seq_reset_prev",
+   "name": "Steps Reset -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_reset",
+   "step_delta": -1
+  },
+  {
+   "key": "seq_reset_next",
+   "name": "Steps Reset +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "seq_reset",
+   "step_delta": 1
+  },
+  {
+   "key": "trig_rate_prev",
+   "name": "Trigger Rate -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "trig_rate",
+   "step_delta": -1
+  },
+  {
+   "key": "trig_rate_next",
+   "name": "Trigger Rate +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "trig_rate",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_gain_prev",
+   "name": "Gain Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_gain",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_gain_next",
+   "name": "Gain Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_gain",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_mod_prev",
+   "name": "Mod Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_mod",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_mod_next",
+   "name": "Mod Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_mod",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_bias_prev",
+   "name": "Bias Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_bias",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_bias_next",
+   "name": "Bias Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_bias",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_xover_prev",
+   "name": "Xover Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_xover",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_xover_next",
+   "name": "Xover Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_xover",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_lpf_in_prev",
+   "name": "Lpf In Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_lpf_in",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_lpf_in_next",
+   "name": "Lpf In Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_lpf_in",
+   "step_delta": 1
+  },
+  {
+   "key": "pot_lpf_out_prev",
+   "name": "Lpf Out Knob Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_lpf_out",
+   "step_delta": -1
+  },
+  {
+   "key": "pot_lpf_out_next",
+   "name": "Lpf Out Knob Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "pot_lpf_out",
+   "step_delta": 1
+  },
+  {
+   "key": "lfo_wave_prev",
+   "name": "LFO Wave -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "lfo_wave",
+   "step_delta": -1
+  },
+  {
+   "key": "lfo_wave_next",
+   "name": "LFO Wave +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "lfo_wave",
+   "step_delta": 1
+  },
+  {
+   "key": "lfo_sync_prev",
+   "name": "LFO Sync -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "lfo_sync",
+   "step_delta": -1
+  },
+  {
+   "key": "lfo_sync_next",
+   "name": "LFO Sync +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "lfo_sync",
+   "step_delta": 1
+  },
+  {
+   "key": "td_range_prev",
+   "name": "Tidal Range -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_range",
+   "step_delta": -1
+  },
+  {
+   "key": "td_range_next",
+   "name": "Tidal Range +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_range",
+   "step_delta": 1
+  },
+  {
+   "key": "td_ramp_prev",
+   "name": "Tidal Ramp -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_ramp",
+   "step_delta": -1
+  },
+  {
+   "key": "td_ramp_next",
+   "name": "Tidal Ramp +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_ramp",
+   "step_delta": 1
+  },
+  {
+   "key": "td_output_prev",
+   "name": "Tidal Output -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_output",
+   "step_delta": -1
+  },
+  {
+   "key": "td_output_next",
+   "name": "Tidal Output +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_output",
+   "step_delta": 1
+  },
+  {
+   "key": "td_sync_prev",
+   "name": "Tidal Sync -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_sync",
+   "step_delta": -1
+  },
+  {
+   "key": "td_sync_next",
+   "name": "Tidal Sync +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "td_sync",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_t_mode_prev",
+   "name": "Random T Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_t_mode",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_t_mode_next",
+   "name": "Random T Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_t_mode",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_t_range_prev",
+   "name": "Random T Range -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_t_range",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_t_range_next",
+   "name": "Random T Range +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_t_range",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_y_div_prev",
+   "name": "Random Y Divider -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_y_div",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_y_div_next",
+   "name": "Random Y Divider +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_y_div",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_x_mode_prev",
+   "name": "Random X Mode -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_mode",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_x_mode_next",
+   "name": "Random X Mode +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_mode",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_x_range_prev",
+   "name": "Random X Range -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_range",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_x_range_next",
+   "name": "Random X Range +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_range",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_x_scale_prev",
+   "name": "Random X Scale -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_scale",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_x_scale_next",
+   "name": "Random X Scale +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_x_scale",
+   "step_delta": 1
+  },
+  {
+   "key": "mb_sync_prev",
+   "name": "Random Sync -",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_sync",
+   "step_delta": -1
+  },
+  {
+   "key": "mb_sync_next",
+   "name": "Random Sync +",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "step_of": "mb_sync",
+   "step_delta": 1
+  },
+  {
+   "key": "enc_press",
+   "name": "Encoder Press",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_sine",
+   "name": "Jack LFO SINE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_tri",
+   "name": "Jack LFO TRI",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_up",
+   "name": "Jack LFO RMP UP",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_down",
+   "name": "Jack LFO RMP DN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_square",
+   "name": "Jack LFO SQUARE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_stepped",
+   "name": "Jack LFO STEPPED",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_out",
+   "name": "Jack LFO OUT",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_out1",
+   "name": "Jack TIDAL OUT 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_out2",
+   "name": "Jack TIDAL OUT 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_out3",
+   "name": "Jack TIDAL OUT 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_out4",
+   "name": "Jack TIDAL OUT 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_t1",
+   "name": "Jack RANDOM T1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_t2",
+   "name": "Jack RANDOM T2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_t3",
+   "name": "Jack RANDOM T3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_y",
+   "name": "Jack RANDOM Y",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_x1",
+   "name": "Jack RANDOM X1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_x2",
+   "name": "Jack RANDOM X2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_x3",
+   "name": "Jack RANDOM X3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_type",
+   "name": "Jack TYPE IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_fam",
+   "name": "Jack FAM IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_gain",
+   "name": "Jack GAIN IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_mod",
+   "name": "Jack MOD IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_bias",
+   "name": "Jack BIAS IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_xover",
+   "name": "Jack XOVER IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_lpf_in",
+   "name": "Jack LPF IN IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_cv_lpf_out",
+   "name": "Jack LPF OUT IN",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_freq",
+   "name": "Jack LFO FREQ",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_sample",
+   "name": "Jack LFO S&H",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_pw",
+   "name": "Jack LFO PW",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_smooth",
+   "name": "Jack LFO SMOOTH",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_offset",
+   "name": "Jack LFO OFFSET",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_cv_scale",
+   "name": "Jack LFO SCALE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_lfo_reset",
+   "name": "Jack LFO RESET",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_cv_freq",
+   "name": "Jack TIDAL FREQ",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_cv_shape",
+   "name": "Jack TIDAL SHAPE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_cv_slope",
+   "name": "Jack TIDAL SLOPE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_cv_smooth",
+   "name": "Jack TIDAL SMOOTH",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_cv_shift",
+   "name": "Jack TIDAL SHIFT",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_voct",
+   "name": "Jack TIDAL V/OCT",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_trig",
+   "name": "Jack TIDAL TRIG",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_td_clock",
+   "name": "Jack TIDAL CLOCK",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_rate",
+   "name": "Jack RANDOM RATE",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_bias",
+   "name": "Jack RANDOM T BIAS",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_jitter",
+   "name": "Jack RANDOM JITTER",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_dejavu",
+   "name": "Jack RANDOM DEJA VU",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_spread",
+   "name": "Jack RANDOM SPREAD",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_xbias",
+   "name": "Jack RANDOM X BIAS",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "tap_mb_cv_steps",
+   "name": "Jack RANDOM STEPS",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "pk",
+   "name": "Patch Step",
+   "options": [
+    "Choose",
+    "Pick input",
+    "Pick output",
+    "Ready"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "pk_t",
+   "name": "Patch Panel",
+   "options": [
+    "Hidden",
+    "Shown"
+   ],
+   "default": 1,
+   "poll": true
+  },
+  {
+   "key": "pk_c",
+   "name": "Patch Cancel",
+   "options": [
+    "Hidden",
+    "Shown"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "pk_j",
+   "name": "Patch Jacks",
+   "options": [
+    "Hidden",
+    "Shown"
+   ],
+   "default": 1,
+   "poll": true
+  },
+  {
+   "key": "pk_p",
+   "name": "Patch Picking",
+   "options": [
+    "Hidden",
+    "Shown"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "pk_cancel",
+   "name": "Cancel Cable",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "pk_done",
+   "name": "Done",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "pk_unplug",
+   "name": "Unplug",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "patch_info",
+   "name": "Patch Info",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "patch_from",
+   "name": "Patch From",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "patch_to",
+   "name": "Patch To",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "pt_lfo_sine",
+   "name": "Cable LFO SINE",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_tri",
+   "name": "Cable LFO TRI",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_up",
+   "name": "Cable LFO RMP UP",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_down",
+   "name": "Cable LFO RMP DN",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_square",
+   "name": "Cable LFO SQUARE",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_stepped",
+   "name": "Cable LFO STEPPED",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_lfo_out",
+   "name": "Cable LFO OUT",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_td_out1",
+   "name": "Cable TIDAL OUT 1",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_td_out2",
+   "name": "Cable TIDAL OUT 2",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_td_out3",
+   "name": "Cable TIDAL OUT 3",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_td_out4",
+   "name": "Cable TIDAL OUT 4",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_t1",
+   "name": "Cable RANDOM T1",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_t2",
+   "name": "Cable RANDOM T2",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_t3",
+   "name": "Cable RANDOM T3",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_y",
+   "name": "Cable RANDOM Y",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_x1",
+   "name": "Cable RANDOM X1",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_x2",
+   "name": "Cable RANDOM X2",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "pt_mb_x3",
+   "name": "Cable RANDOM X3",
+   "options": [
+    "-",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "diag_0",
+   "name": "Diagram 0",
+   "options": [
+    "-",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "diag_1",
+   "name": "Diagram 1",
+   "options": [
+    "-",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "diag_2",
+   "name": "Diagram 2",
+   "options": [
+    "-",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "diag_3",
+   "name": "Diagram 3",
+   "options": [
+    "-",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_1",
+   "name": "Step 1 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_2",
+   "name": "Step 2 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_3",
+   "name": "Step 3 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_4",
+   "name": "Step 4 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_5",
+   "name": "Step 5 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_6",
+   "name": "Step 6 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_7",
+   "name": "Step 7 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "stp_8",
+   "name": "Step 8 State",
+   "options": [
+    "EMPTY",
+    "SAVED",
+    "ACTIVE"
+   ],
+   "default": 0,
+   "poll": true
+  },
+  {
+   "key": "scr_main_1",
+   "name": "Main Screen 1",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_main_2",
+   "name": "Main Screen 2",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_main_3",
+   "name": "Main Screen 3",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_main_4",
+   "name": "Main Screen 4",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_seq_1",
+   "name": "Seq Screen 1",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_seq_2",
+   "name": "Seq Screen 2",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_seq_3",
+   "name": "Seq Screen 3",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_lfo_1",
+   "name": "Lfo Screen 1",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_lfo_2",
+   "name": "Lfo Screen 2",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_lfo_3",
+   "name": "Lfo Screen 3",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_lfo_4",
+   "name": "Lfo Screen 4",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_tidal_1",
+   "name": "Tidal Screen 1",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_tidal_2",
+   "name": "Tidal Screen 2",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_tidal_3",
+   "name": "Tidal Screen 3",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "scr_tidal_4",
+   "name": "Tidal Screen 4",
+   "min": 0.0,
+   "max": 0.0,
+   "default": 0.0,
+   "display": "string"
+  },
+  {
+   "key": "src_cv_type",
+   "name": "Cable TYPE IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_fam",
+   "name": "Cable FAM IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_gain",
+   "name": "Cable GAIN IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_mod",
+   "name": "Cable MOD IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_bias",
+   "name": "Cable BIAS IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_xover",
+   "name": "Cable XOVER IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_lpf_in",
+   "name": "Cable LPF IN IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_cv_lpf_out",
+   "name": "Cable LPF OUT IN",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_freq",
+   "name": "Cable LFO FREQ",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_sample",
+   "name": "Cable LFO S&H",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_pw",
+   "name": "Cable LFO PW",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_smooth",
+   "name": "Cable LFO SMOOTH",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_offset",
+   "name": "Cable LFO OFFSET",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_cv_scale",
+   "name": "Cable LFO SCALE",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_lfo_reset",
+   "name": "Cable LFO RESET",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_cv_freq",
+   "name": "Cable TIDAL FREQ",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_cv_shape",
+   "name": "Cable TIDAL SHAPE",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_cv_slope",
+   "name": "Cable TIDAL SLOPE",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_cv_smooth",
+   "name": "Cable TIDAL SMOOTH",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_cv_shift",
+   "name": "Cable TIDAL SHIFT",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_voct",
+   "name": "Cable TIDAL V/OCT",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_trig",
+   "name": "Cable TIDAL TRIG",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_td_clock",
+   "name": "Cable TIDAL CLOCK",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_rate",
+   "name": "Cable RANDOM RATE",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_bias",
+   "name": "Cable RANDOM T BIAS",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_jitter",
+   "name": "Cable RANDOM JITTER",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_dejavu",
+   "name": "Cable RANDOM DEJA VU",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_spread",
+   "name": "Cable RANDOM SPREAD",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_xbias",
+   "name": "Cable RANDOM X BIAS",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "src_mb_cv_steps",
+   "name": "Cable RANDOM STEPS",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_sine_main",
+   "name": "Out LFO SINE To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_sine_tidal",
+   "name": "Out LFO SINE To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_sine_random",
+   "name": "Out LFO SINE To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_tri_main",
+   "name": "Out LFO TRI To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_tri_tidal",
+   "name": "Out LFO TRI To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_tri_random",
+   "name": "Out LFO TRI To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_up_main",
+   "name": "Out LFO RMP UP To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_up_tidal",
+   "name": "Out LFO RMP UP To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_up_random",
+   "name": "Out LFO RMP UP To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_down_main",
+   "name": "Out LFO RMP DN To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_down_tidal",
+   "name": "Out LFO RMP DN To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_down_random",
+   "name": "Out LFO RMP DN To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_square_main",
+   "name": "Out LFO SQUARE To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_square_tidal",
+   "name": "Out LFO SQUARE To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_square_random",
+   "name": "Out LFO SQUARE To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_stepped_main",
+   "name": "Out LFO STEPPED To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_stepped_tidal",
+   "name": "Out LFO STEPPED To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_stepped_random",
+   "name": "Out LFO STEPPED To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_out_main",
+   "name": "Out LFO OUT To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_out_tidal",
+   "name": "Out LFO OUT To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_lfo_out_random",
+   "name": "Out LFO OUT To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out1_main",
+   "name": "Out TIDAL OUT 1 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out1_lfo",
+   "name": "Out TIDAL OUT 1 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out1_random",
+   "name": "Out TIDAL OUT 1 To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out2_main",
+   "name": "Out TIDAL OUT 2 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out2_lfo",
+   "name": "Out TIDAL OUT 2 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out2_random",
+   "name": "Out TIDAL OUT 2 To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out3_main",
+   "name": "Out TIDAL OUT 3 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out3_lfo",
+   "name": "Out TIDAL OUT 3 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out3_random",
+   "name": "Out TIDAL OUT 3 To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out4_main",
+   "name": "Out TIDAL OUT 4 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out4_lfo",
+   "name": "Out TIDAL OUT 4 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_td_out4_random",
+   "name": "Out TIDAL OUT 4 To RANDOM",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t1_main",
+   "name": "Out RANDOM T1 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t1_lfo",
+   "name": "Out RANDOM T1 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t1_tidal",
+   "name": "Out RANDOM T1 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t2_main",
+   "name": "Out RANDOM T2 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t2_lfo",
+   "name": "Out RANDOM T2 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t2_tidal",
+   "name": "Out RANDOM T2 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t3_main",
+   "name": "Out RANDOM T3 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t3_lfo",
+   "name": "Out RANDOM T3 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_t3_tidal",
+   "name": "Out RANDOM T3 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_y_main",
+   "name": "Out RANDOM Y To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_y_lfo",
+   "name": "Out RANDOM Y To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_y_tidal",
+   "name": "Out RANDOM Y To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x1_main",
+   "name": "Out RANDOM X1 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x1_lfo",
+   "name": "Out RANDOM X1 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x1_tidal",
+   "name": "Out RANDOM X1 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x2_main",
+   "name": "Out RANDOM X2 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x2_lfo",
+   "name": "Out RANDOM X2 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x2_tidal",
+   "name": "Out RANDOM X2 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x3_main",
+   "name": "Out RANDOM X3 To MAIN",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x3_lfo",
+   "name": "Out RANDOM X3 To LFO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "xo_mb_x3_tidal",
+   "name": "Out RANDOM X3 To TIDAL",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "sel",
+   "name": "Selected Jack",
+   "options": [
+    "-",
+    "LFO SINE",
+    "LFO TRI",
+    "LFO RMP UP",
+    "LFO RMP DN",
+    "LFO SQUARE",
+    "LFO STEPPED",
+    "LFO OUT",
+    "TIDAL OUT 1",
+    "TIDAL OUT 2",
+    "TIDAL OUT 3",
+    "TIDAL OUT 4",
+    "RANDOM T1",
+    "RANDOM T2",
+    "RANDOM T3",
+    "RANDOM Y",
+    "RANDOM X1",
+    "RANDOM X2",
+    "RANDOM X3",
+    "TYPE IN",
+    "FAM IN",
+    "GAIN IN",
+    "MOD IN",
+    "BIAS IN",
+    "XOVER IN",
+    "LPF IN IN",
+    "LPF OUT IN",
+    "LFO FREQ",
+    "LFO S&H",
+    "LFO PW",
+    "LFO SMOOTH",
+    "LFO OFFSET",
+    "LFO SCALE",
+    "LFO RESET",
+    "TIDAL FREQ",
+    "TIDAL SHAPE",
+    "TIDAL SLOPE",
+    "TIDAL SMOOTH",
+    "TIDAL SHIFT",
+    "TIDAL V/OCT",
+    "TIDAL TRIG",
+    "TIDAL CLOCK",
+    "RANDOM RATE",
+    "RANDOM T BIAS",
+    "RANDOM JITTER",
+    "RANDOM DEJA VU",
+    "RANDOM SPREAD",
+    "RANDOM X BIAS",
+    "RANDOM STEPS"
+   ],
+   "default": 0
+  }
+ ]
+}

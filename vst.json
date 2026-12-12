@@ -1,0 +1,49 @@
+{
+  "name": "DISTRUCTION",
+  "vendor": "L'Cronx",
+  "uid": "LcDs",
+  "version": 203,
+  "so": "distruction.so",
+  "params": "params.json",
+  "effect": true,
+  "build": {
+    "root": ".",
+    "sources": [
+      "src/engine.cc",
+      "src/mods.cc",
+      "src/tidal.cc",
+      "src/random.cc",
+      "third_party/mutable/stmlib/dsp/units.cc",
+      "third_party/mutable/stmlib/utils/random.cc",
+      "third_party/mutable/tides2/poly_slope_generator.cc",
+      "third_party/mutable/tides2/resources.cc",
+      "third_party/mutable/marbles/resources.cc",
+      "third_party/mutable/marbles/random/discrete_distribution_quantizer.cc",
+      "third_party/mutable/marbles/random/lag_processor.cc",
+      "third_party/mutable/marbles/random/output_channel.cc",
+      "third_party/mutable/marbles/random/quantizer.cc",
+      "third_party/mutable/marbles/random/t_generator.cc",
+      "third_party/mutable/marbles/random/x_y_generator.cc",
+      "third_party/mutable/marbles/ramp/ramp_extractor.cc"
+    ],
+    "cflags": [
+      "-Isrc",
+      "-Ithird_party/mutable"
+    ],
+    "libs": [
+      "-lm",
+      "-ldl",
+      "-lpthread"
+    ]
+  },
+  "layout": "layout.conf",
+  "title_font": "art/fonts/TitilliumWeb-SemiBold.ttf",
+  "defines": {
+    "HAS_DISPLAY_REV": 1,
+    "HAS_SONG_POS": 1,
+    "PARAM_TEXT_MAX": 64,
+    "DISPLAY_REV_NO_UPDATE": 1
+  },
+  "presets": "presets.json",
+  "tile": "art/tile.png"
+}
