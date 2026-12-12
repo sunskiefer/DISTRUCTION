@@ -38,7 +38,7 @@ IN L / IN R → XOVER split ─┬─ highs → LPF IN → distortion (TYPE in i
 - **GAIN**: how hard the signal drives the distortion, from -12 to +54 dB. The output is kept near the input level, so
   more GAIN means more distortion, not more volume.
 - **MOD** and **BIAS**: what they do depends on the type (see [section 4](#4-the-37-types)). When a type doesn't use
-  one of them, the screen says **NO MOD** or **NO BIAS**, like the dots in the module's manual.
+  one of them, the screen says **NO MOD** or **NO BIAS**, like the dots on the original module.
 
 A soft limiter at the very end keeps the output from clipping.
 

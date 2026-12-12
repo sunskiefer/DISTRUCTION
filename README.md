@@ -2,7 +2,7 @@
 
 A multi-distortion effect for the Akai Force / MPC OS (VST2, ARMv7), by L'Cronx.
 
-DISTRUCTION is modelled on the Ohm Force Ohmicide Eurorack module and follows its manual: 37 distortion types in
+DISTRUCTION is its own recreation of the distortion engine of the Ohm Force Ohmicide Eurorack module: 37 distortion types in
 three families, a crossover that keeps the lows clean, low-pass filters before and after the distortion, and the
 module's four running modes with a step sequencer. Three modulators are built in: an LFO, a TIDAL slope generator and
 a RANDOM generator. You patch them with cables by touch, across all the pages. The panel is drawn in the look of the
@@ -80,7 +80,7 @@ Bundled third-party code belongs to its authors under their own licences:
 - [mpc-vst-plugins](https://github.com/sd88me/mpc-vst-plugins) (MIT), by sd88me: the VST2 wrapper and the skin tools.
 - Mutable Instruments' Tides 2 and Marbles code (MIT), by Émilie Gillet: the TIDAL and RANDOM modulators.
 
-The distortion types follow the descriptions in the Ohm Force Ohmicide Eurorack manual. DISTRUCTION is an independent
+DISTRUCTION's distortion engine is its own code, recreating the Ohm Force Ohmicide Eurorack module. DISTRUCTION is an independent
 recreation and is not affiliated with Ohm Force.
 
 Tips: [ko-fi.com/lcronx](https://ko-fi.com/lcronx)
