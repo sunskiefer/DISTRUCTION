@@ -10,8 +10,14 @@ HOMICIDE kick panel.
 
 ![MAIN page](docs/img/page_main.png)
 
-**Status: 0.2.2.** Patching and cables were confirmed working on an Akai Force on 2026-12-12. Built for MPC OS 3.x
-on the Force and the other first-generation (32-bit, ARMv7) devices.
+**Status: 0.2.3.** Tested on an Akai Force with MPC OS 3.9.1 (2026-12-12). The Gen2 (64-bit) build is tested on
+64-bit ARM in an emulator, not yet on a Gen2 device.
+
+| Device | Download |
+|---|---|
+| Akai Force and the Gen1 MPCs (32-bit), MPC OS 3.x | `DISTRUCTION-0.2.3-mpc-armv7.zip` |
+| Gen2 MPCs: Live III, XL, One G2, Key 37 G2 (64-bit) | `DISTRUCTION-0.2.3-mpc-aarch64.zip` |
+| Any MPC on MPC OS 3.10.1 and later, copied by hand | `DISTRUCTION-0.2.3-mpc-sdk.zip` |
 
 The full manual is in **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**.
 
@@ -45,9 +51,12 @@ The full manual is in **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**.
 | LFO | TIDAL | RANDOM |
 
 ## Install
-The release zip is `DISTRUCTION-0.2.2-mpc-armv7.zip`. Unzip it and follow `INSTALL.md` inside. The scripted install
-needs root shell access to the device; the manual steps are in the same file. To remove the plugin, run
-`uninstall.sh`.
+Download the zip for your device from the [Releases](https://github.com/sunskiefer/DISTRUCTION/releases) page.
+
+- **armv7 / aarch64 zips:** unzip and follow `INSTALL.md` inside. The scripted install needs root shell access to the
+  device; the manual steps are in the same file. To remove the plugin, run `uninstall.sh`.
+- **SDK zip (MPC OS 3.10.1 and later):** unzip it and copy the `L'Cronx - VST - DISTRUCTION` folder into a Synths
+  folder on the device. It holds both the 32-bit and the 64-bit plugin.
 
 ## Patching in short
 1. Tap a jack. A red ring marks it, and the screen says what to tap next.
@@ -58,9 +67,11 @@ needs root shell access to the device; the manual steps are in the same file. To
 An output feeds one input at a time. A new cable into an input that already has one replaces it.
 
 ## Build from source
-`./build.sh` builds the Force (ARMv7) plugin and its skin into `build/package/`. It needs Python 3 with Pillow and
-numpy, rsvg-convert, a host gcc and Zig (`pip install ziglang`). The tests run as Force code in qemu: `bash
-test/run_tests.sh`.
+`./build.sh` builds the Force / Gen1 (ARMv7) plugin and its skin into `build/package/`, and `ARCH=aarch64 ./build.sh`
+the Gen2 one into `build/package-aarch64/`. It needs Python 3 with Pillow and
+numpy, rsvg-convert, a host gcc and Zig (`pip install ziglang`). The tests run as ARM code in qemu: `bash
+test/run_tests.sh` (and `ARCH=aarch64 bash test/run_tests.sh`). The release zips are made with the catalog's packaging
+tools in `third_party/mpc-release-tools` (`release.py`, `sdk_zip.py`, `catalog_check.py`).
 
 ## Licence
 DISTRUCTION's own code and art: [PolyForm Noncommercial 1.0.0](LICENSE).

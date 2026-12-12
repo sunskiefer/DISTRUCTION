@@ -1,4 +1,4 @@
-# DISTRUCTION user guide (0.2.2)
+# DISTRUCTION user guide (0.2.3)
 
 DISTRUCTION is an insert effect for the Akai Force / MPC OS. Put it on an audio track, a bus or the master. It has
 five pages: **MAIN**, **SEQ**, **LFO**, **TIDAL** and **RANDOM**. Move between them with MPC's own page tabs at the
@@ -228,12 +228,22 @@ saved sequencer steps.
 
 ## 12. Install and remove
 
-1. Unzip `DISTRUCTION-0.2.2-mpc-armv7.zip`.
+Pick the zip for your device:
+
+| Device | Zip |
+|---|---|
+| Akai Force and the Gen1 MPCs (32-bit), MPC OS 3.x | `DISTRUCTION-0.2.3-mpc-armv7.zip` |
+| Gen2 MPCs: Live III, XL, One G2, Key 37 G2 (64-bit) | `DISTRUCTION-0.2.3-mpc-aarch64.zip` |
+| Any MPC on MPC OS 3.10.1 and later | `DISTRUCTION-0.2.3-mpc-sdk.zip` |
+
+**armv7 and aarch64 zips:**
+1. Unzip the zip.
 2. Follow `INSTALL.md` inside. The scripted install (`install.sh`) needs root shell access to the device; `INSTALL.md`
    also has the manual steps. MPC is restarted, and its settings file is backed up first.
 3. To remove the plugin, run `uninstall.sh` from the same folder.
 
-Requirements: MPC OS 3.x on the Akai Force or another first-generation (32-bit, ARMv7) device.
+**SDK zip (MPC OS 3.10.1 and later):** unzip it and copy the `L'Cronx - VST - DISTRUCTION` folder into a Synths folder
+on the device. It holds both the 32-bit and the 64-bit plugin, and the MPC picks the right one.
 
 ## 13. Panel editor
 
